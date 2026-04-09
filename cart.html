@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart - Sugar Grove</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Pacifico&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="hero" id="top">
+    <div class="overlay"></div>
+    <nav class="navbar">
+      <div class="logo">Sugar Grove</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="cart.html">Cart</a></li>
+      </ul>
+      <a class="btn btn-primary" href="index.html">Start Order</a>
+    </nav>
+    <div class="hero-content">
+      <h1>Your Cart</h1>
+      <p>Review your selection and checkout.</p>
+      <a href="index.html" class="btn btn-ghost">Back to Menu</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="section-header">
+        <h2>Shopping Cart</h2>
+        <p>Update quantities or remove items before checkout.</p>
+      </div>
+      <div class="card-grid" id="cartGrid">
+        <p class="text-muted">Your cart is empty. Add a boba from the menu.</p>
+      </div>
+      <div class="cart-total" id="cartTotal" aria-live="polite"></div>
+      <button id="checkoutBtn" class="btn btn-primary" type="button">Checkout</button>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Sugar Grove. Made with love & tapioca.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
